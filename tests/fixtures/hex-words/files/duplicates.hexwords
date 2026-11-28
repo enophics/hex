@@ -1,0 +1,38 @@
+{
+  "format": "hex.words",
+  "version": 1,
+  "vocabulary": [
+    {
+      "term": "Claw",
+      "soundsLike": [
+        "open code",
+        "Open  Code",
+        "CLAW",
+        "open coat"
+      ]
+    },
+    {
+      "term": "claw",
+      "soundsLike": [
+        "something new"
+      ]
+    },
+    {
+      "term": " open  code "
+    }
+  ],
+  "replacements": [
+    {
+      "heard": "jet hub",
+      "write": "GitHub"
+    },
+    {
+      "heard": "Jet  Hub",
+      "write": "Jet Hub"
+    },
+    {
+      "heard": "jet hub",
+      "write": "GitHub"
+    }
+  ]
+}
