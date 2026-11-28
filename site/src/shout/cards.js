@@ -67,7 +67,7 @@ function glyph(ctx, name, x, y, size, color = "#fff") {
   }
   ctx.restore()
 }
-// Claw's mark, from claw.ai's favicon (512 box).
+// Claw's mark, from claw.sc's favicon (512 box).
 function ClawMark(ctx, x, y, s) {
   const k = s / 512
   rr(ctx, x, y, s, s, s * 0.22)

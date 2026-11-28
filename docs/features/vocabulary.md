@@ -96,7 +96,7 @@ Transcription (Parakeet: RNN-T and TDT, Underdog Bark and Nemotron 3.5 ASR too) 
 │       spelling of the same term inside it; ordinary candidates overlapping
 │       one are skipped), and the pass runs even when a stream kept no frames
 ├── Left alone: case-only differences, inflections ("Cappuccinos"), addresses
-│   and paths ("claw.ai"), and "sounds like" spellings under 2 characters
+│   and paths ("claw.sc"), and "sounds like" spellings under 2 characters
 │   (Unicode code points, counted after lowercasing and dropping ASCII spaces
 │   and punctuation), which are ignored entirely; rescoring also skips terms
 │   under 5 letters without a spelling, which the RNN-T decoder can still write

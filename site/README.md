@@ -67,7 +67,7 @@ renders it, with a Canvas 2D fallback (`?canvas2d` forces it).
   the calm stage with no shake or flashes.
 - Dax, Jay and Frank (teammates) appear with their real X avatars; everyone else is
   invented with a generated portrait (`src/shout/assets/people.webp`). Brand glyphs
-  are Simple Icons (CC0) and Lucide (ISC); Claw's mark is from claw.ai.
+  are Simple Icons (CC0) and Lucide (ISC); Claw's mark is from claw.sc.
 
 `VITE_SHOUT_CAPTURE=1` builds a capture variant with a deterministic frame stepper
 (`?capture`, `window.__shout`) and an audio play log; production builds strip it.

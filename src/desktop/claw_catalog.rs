@@ -13,7 +13,7 @@ use crate::dictation::processor::ModelCatalog;
 /// that needs it shows.
 pub(crate) const CLAW_RETRY_INTERVAL: Duration = Duration::from_secs(60);
 const MAX_CLAW_ERROR_BYTES: usize = 4 * 1024;
-const CLAW_DOCS_URL: &str = "https://v2.claw.ai/";
+const CLAW_DOCS_URL: &str = "https://v2.claw.sc/";
 
 pub(crate) enum ModelCatalogState {
     Loading,

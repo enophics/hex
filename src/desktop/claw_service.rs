@@ -26,7 +26,7 @@ use serde::Deserialize;
 /// What features say when no service answers.
 const NOT_RUNNING: &str = "Claw isn't running";
 /// What features say when a registered service has no `/api/info`.
-const OUTDATED: &str = "Update Claw 2 from https://claw.ai/v2/install";
+const OUTDATED: &str = "Update Claw 2 from https://claw.sc/v2/install";
 const MAX_REGISTRATION_BYTES: u64 = 64 * 1024;
 const MAX_REGISTRATIONS: usize = 16;
 const MAX_RESPONSE_BYTES: usize = 16 * 1024 * 1024;

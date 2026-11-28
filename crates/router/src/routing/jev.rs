@@ -29,7 +29,7 @@ pub const JEV_ROUTING: &str = "jevRouting";
 /// Pinned: `jev-1.13` beat `jev-1.14` significantly across our 60-capture / 1,080-trial
 /// routing eval; re-evaluate before changing.
 pub const MODEL: &str = "jev-1.13";
-const ENDPOINT: &str = "https://claw.ai/inference/systemone/v1/systemone";
+const ENDPOINT: &str = "https://claw.sc/inference/systemone/v1/systemone";
 /// Cloudflare answers 403 (error 1010) to requests without a user agent.
 const USER_AGENT: &str = concat!("scrawl/", env!("CARGO_PKG_VERSION"));
 /// Dollars per million input tokens (`jev-1.13`).

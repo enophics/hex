@@ -4,7 +4,7 @@
 
 The 2026-08-26 compatibility baseline is Claw V2 commit
 [`6c392355dd6c4f15889d28273c6e3dbf69c4548c`](https://github.com/enophics/claw/tree/6c392355dd6c4f15889d28273c6e3dbf69c4548c)
-and the [official V2 API reference](https://claw.ai/v2/docs/api/).
+and the [official V2 API reference](https://claw.sc/v2/docs/api/).
 The newest published V2-branch CLI verified in the npm registry was
 [`@claw-ai/cli@0.0.0-dev-18334`](https://www.npmjs.com/package/@claw-ai/cli/v/0.0.0-dev-18334),
 published from that same commit by
